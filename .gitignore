@@ -22,3 +22,5 @@ build/
 # Operating System files
 .DS_Store
 Thumbs.db
+
+diamonds.db
